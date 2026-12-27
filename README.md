@@ -202,6 +202,7 @@ Problems where mathematical reasoning depends on **visual scenes, icon diagrams,
 - [[VReST]](https://arxiv.org/abs/2506.08691) VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism - ACL 2025
 - [[Tree of Thoughts]](https://arxiv.org/abs/2305.10601) Tree of Thoughts: Deliberate Problem Solving with Large Language Models - NeurIPS 2023
 - [[Graph of Thoughts]](https://arxiv.org/abs/2308.09687) Graph of Thoughts: Solving Elaborate Problems with Large Language Models - AAAI 2024
+- [[More Agents Is All You Need]](https://arxiv.org/abs/2402.05120) More Agents Is All You Need - TMLR 2024
 
 ### Reinforcement Learning for Reasoning
 
